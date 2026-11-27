@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.code0.ai.kr/sitemap.xml
+Sitemap: https://blog.code0.ai.kr/sitemap.xml
